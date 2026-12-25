@@ -1,90 +1,83 @@
 # 01 — Core Concept & Design Pillars
 
 > **Working Title:** Firehawk Evolution
-> **Target Audience (Audience of One First!):** A player who adores *Spore*'s Creators and the journey through Cell, Creature, Tribal, and Civilization stages — who wants a deeper, warmer, more cohesive version of that fantasy without the Space Stage bloat.
+> **Primary Player:** Someone who loves *Spore* as a cozy, creative sandbox — especially tinkering in the Creators and exploring/evolving through the Creature Stage — who wants modernized stylized 3D visuals and deeper, better-connected stages without Space Stage bloat.
 
 ---
 
 ## High-Concept Pitch
 
-**Sculpt a species from scratch, live as them in a breathing ecosystem, guide their first campfires and tamed companions, and watch their unique biology blossom into a civilization of your own design.**
+**Sculpt a colorful 3D species from scratch, explore and evolve in a cozy living ecosystem, and guide your species from its first campfires to a thriving civilization — starting in whatever era you feel like playing.**
+
+---
+
+## Locked-In Vision Decisions
+
+| Area | Decision |
+| --- | --- |
+| **Vibe & Difficulty** | **Cozy creative sandbox first.** Light survival and strategy tension for flavor and fun, never punishing ("definitely not Dark Souls"). |
+| **Visual Style** | **Modern stylized, colorful 3D** — keeping *Spore*'s expressive, animated CGI charm, brought up to modern lighting, materials, and animation standards. |
+| **Scope** | **Planetary Arc only** — Cell → Creature → Tribe → Civilization. No Space Stage. |
+| **Part Stats vs. Looks** | **Part tiers + upgrades + Visual Transmog.** Exploring to find stronger/unique parts still feels exciting, parts can be upgraded, and unlocked parts can be visually styled to look like *any* other unlocked part in that slot (like *Assassin's Creed* transmog) so min-maxing never ruins a cute design. |
+| **Stage Continuity** | Each era plays as its own fresh experience (so it never gets repetitive), while reaching milestones/builds in earlier eras unlocks **permanent abilities & cultural bonuses** going forward — and players can still evolve further in later eras up to a point. |
+| **Start-in-Any-Era** | Players can start a new game in **any era** (Cell, Creature, Tribe, or Civ) with a choice of **Full Sandbox** (all unlocked), **Curated Starter** (pick a starting build with points, unlock the rest as you play), or **Full Journey** (classic progression). |
+| **Build Order** | **1. Creature Creator Toybox** (with cross-era data & procedural animation foundation) → **2. Creature Stage** (wife's favorite, playtest until genuinely joyful!) → **3. Next era** (decide between Cell prologue or Tribal next based on playtesting). |
 
 ---
 
 ## The 5 Design Pillars
 
-In game design, **pillars** are the 4–5 rules you check every idea against. If a feature breaks a pillar, cut or rethink it.
+Every feature gets checked against these five rules:
 
 1. **Creation Is Play, Not Paperwork**
-   The Creators (creature, outfit, building, vehicle) should be toys in their own right — intuitive, tactile, expressive, and instantly rewarding to test and watch come alive. Never force a player to make their creation ugly just to get better stats.
+   The Creators (creature, outfit, building, vehicle) are toys in their own right — intuitive, tactile, expressive, and instantly rewarding to test. Min-maxing and aesthetics never fight each other thanks to upgrades and transmog.
 
-2. **One Living Planet, Not Five Disconnected Minigames**
-   Every stage takes place on the *same* evolving world. The reefs where you swam as a cell become the coasts your creatures explore, the forests your tribe settles, and the bays where your civilization's ships sail.
+2. **Cozy First, Curiosity Always**
+   The world invites exploration, discovery, and experimentation without harsh failure states. Danger exists to make the world feel alive, not to frustrate the player.
 
-3. **Biology Shapes Culture**
-   What you evolve *matters later*. Diet, locomotion, senses, and temperament don't vanish when you invent fire — they unlock unique tribal traditions, domesticated pets, architectural quirks, and civilization playstyles.
+3. **Fresh Eras, Lasting Echoes**
+   Every era feels distinct and fun to play on its own, yet your earlier choices echo forward as permanent traits, abilities, and cultural identity — and you can jump straight into any era you want.
 
-4. **Multiple Joyful Ways to Thrive**
-   Friendly/social, curious/scientific, defensive/harmonious, or fierce/territorial should *all* feel deep and fun — not just "click the red button vs. click the green button."
+4. **Small, Living Ecosystems Beat Giant Empty Worlds**
+   A hand-crafted, biome-rich world with memorable wildlife, weather, and charming behavior beats a massive empty procedural planet.
 
-5. **Small & Deep Beats Huge & Empty**
-   A tight, expressive world with memorable neighboring species, distinct biomes, and charming animation beats procedural infinity every time.
+5. **Modern Animated Charm**
+   Colorful, expressive 3D creatures and worlds that feel like a playable modern animated film rather than a 2008 relic.
 
 ---
 
 ## The Four-Stage Planetary Arc
 
 ### Stage 1 — Cell (The Tide Pool)
-- **Fantasy:** Tiny, vibrant, immediate fun — the warm-up that introduces how your species eats, moves, and reacts.
-- **Core Loop:** Swim through layered tide-pool depths (sunlit shallows to murky vents), eat, dodge/outsmart bigger cells, discover simple evolutionary traits (diet, locomotion, senses, defenses), and mate to evolve.
-- **Carryover to Creature:** Sets your starting diet (herbivore / carnivore / omnivore / filter-feeder), baseline temperament, and first body-plan hint (fins, cilia, shell, tendrils).
+- **Role:** Breezy, vibrant origin story — easy to pick up, quick to play, optional to skip via Start-in-Any-Era.
+- **Core Loop:** Swim through layered sunlit tide pools, eat, evade bigger swimmers, discover early diet/mobility traits, and evolve onto land.
+- **Carryover:** Unlocks starting diet, baseline body hints, and 1–2 permanent Origin Traits (e.g., *Amphibious*, *Swift Swimmer*, *Armored Shell*, *Bioluminescent*).
 
-### Stage 2 — Creature (The Wild World)
-- **Fantasy:** *Being* your creature in a lush, lively ecosystem — exploring, growing up, making friends (or rivals), and carving out your niche.
-- **Core Loop:** Explore distinct biomes, forage or hunt, interact with other species through expressive behaviors (curiosity, play, gifts, mimicry, warnings, or territorial battles), raise offspring, and unlock evolutionary adaptations through what you actually *do* (swimming a lot unlocks aquatic adaptations; climbing unlocks grip/gliding; socializing unlocks expressive voices/plumes).
-- **Creator Role:** Full **Creature Creator** — spine, limbs, mouths, eyes, patterns, voices, and personality animations.
-- **Carryover to Tribe:** Your species' physical traits (speed, climbing, swimming, night vision, pack size, social vs. solitary) and relationships with neighboring species (some remember you as friends — ready to be tamed later!).
+### Stage 2 — Creature (The Wild World) — *Priority #1 Gameplay Stage*
+- **Role:** The heart of the game. Live as your handmade creature in a cozy, colorful, breathing ecosystem.
+- **Core Loop:** Explore rich biomes, forage/hunt, find hidden fossils & rare parts, befriend or outsmart neighboring species, raise adorable babies, and evolve through both exploration and what you actually do.
+- **Creator Role:** Full **Creature Creator** (body sculpting, parts, upgrades, transmog, painting, voice/personality).
+- **Carryover:** Unlocks permanent **Species Heritage Abilities** (e.g., *Pack Bond*, *Glide*, *Night Vision*, *Master Forager*, *Songweaver*) and remembers friendly species that can be tamed in Tribal Stage.
 
 ### Stage 3 — Tribe (The First Campfire)
-- **Fantasy:** Moving from wild animal to clever community — tools, music, taming wild beasts, dressing your creatures, and meeting rival tribes.
-- **Core Loop:** Grow a cozy village, assign roles (gatherers, hunters, crafters, musicians, scouts), tame wild creatures from Stage 2 as companions/mounts/livestock, invent early culture (fire, instruments, art, shelter), and choose how to relate to neighboring tribes (trade, festivals, alliances, or raids).
-- **Creator Role:** **Outfit & Tool Creator** (hats, cloaks, masks, charms, instruments, tribal totems) + customizable **Tribal Huts**.
-- **Carryover to Civilization:** Your tribe's cultural identity (e.g., Harmonious, Artisanal, Mercantile, Martial, Nature-Bonded), domesticated species, and village layout anchor your capital city.
+- **Role:** Cozy community builder — your clever creatures discover tools, music, outfits, fire, and taming.
+- **Core Loop:** Grow a lively village, dress villagers in custom outfits, tame wild creatures from Stage 2 as companions/mounts/helpers, trade or festival with neighboring tribes (or defend/raid if you prefer), and still make limited evolutionary tweaks to your species.
+- **Creator Role:** **Outfit & Tool Creator** + customizable **Tribal Huts**.
+- **Carryover:** Unlocks permanent **Cultural Identity** traits and domesticated companion species for Civilization Stage.
 
 ### Stage 4 — Civilization (A Planet Made by You)
-- **Fantasy:** Guiding your species' cities across the whole planet — designing iconic architecture and vehicles, balancing nature and progress, and uniting the world in your own style.
-- **Core Loop:** Build and customize cities across biomes, design land/sea/air vehicles, establish trade, culture, diplomacy, or defense with rival nations of your own species (and maybe even uplift or protect wild ecosystems!), and reach a world-uniting victory (Cultural Wonder, Trade Federation, Ecological Harmony, or Conquest).
-- **Creator Role:** **Building Creator** (City Hall, Homes, Factories, Cultural/Entertainment hubs) and **Vehicle Creator** (Land, Sea, Air).
-- **Endgame Sandbox:** Instead of abruptly shooting into an empty galaxy, winning lets you keep playing in a **Living Planet Sandbox** — remixing creatures, decorating cities, running festivals, or watching your biosphere evolve.
+- **Role:** Creative, expressive city & world builder — guide your species' cities across the planet in your own aesthetic style.
+- **Core Loop:** Design iconic buildings and land/sea/air vehicles, build thriving cities across biomes, manage diplomacy/trade/culture (or playful conquest) with rival nations, and unite the planet on your own terms — transitioning into an open **Living Planet Sandbox**.
+- **Creator Role:** **Building Creator** & **Vehicle Creator**.
 
 ---
 
-## The Smart Way to Actually Build This (Vertical Slice Strategy)
+## Modular Build Roadmap
 
-A huge mistake first-time game projects make is trying to build all 4 stages at once (and burning out before anything is playable).
+Because **Start-in-Any-Era** is built into the architecture from day one, every milestone is a standalone, playable game slice that your wife can actually sit down and play:
 
-Instead, we can design the whole vision on paper **first**, then build in **playable milestones** — where every milestone is genuinely fun for your wife to play on its own:
-
-1. **Milestone 0 — Game Design Bible (Now):** Lock in the feel, tone, visual style, core loops, and technical stack.
-2. **Milestone 1 — The Creature Toybox (Vertical Slice):** A standalone, super-fun Creature Creator + small test playground where you can sculpt a creature, paint it, and watch it walk, emote, eat, and play. *(If this isn't pure joy, nothing else matters!)*
-3. **Milestone 2 — Creature Stage Mini-Ecosystem:** One lush biome with 4–5 AI species, food web, social/predator interactions, and evolving traits.
-4. **Milestone 3 — Cell Stage Prologue:** Quick, juicy tide-pool origin that flows seamlessly into Creature Stage.
-5. **Milestone 4 — Tribe Stage:** Growing your nest into a village, outfits, taming, and rival tribes.
-6. **Milestone 5 — Civilization Stage:** Cities, buildings, vehicles, and uniting the planet.
-
----
-
-## Open Design Decisions (What We Should Decide Next)
-
-1. **Tone & Visual Style:**
-   - Cozy stylized 3D (like *Spore* / *Slime Rancher* / *Animal Crossing* — colorful, expressive, approachable)?
-   - Stylized 2.5D / diorama look (easier to build solo/small-team while still feeling tactile and charming)?
-   - More grounded/naturalistic (*Thrive* / *Niche* / *Ancestors*)?
-2. **Difficulty & Vibe:**
-   - Mostly **cozy & creative** (low stress, forgiving, focus on discovery and self-expression)?
-   - **Balanced** (real survival tension and strategy, with difficulty sliders)?
-   - **Deep strategy/sim** (challenging ecology and civilization management)?
-3. **Where does she spend the *most* time in Spore?**
-   - Does she spend hours tweaking creatures/buildings, or rushing through stages to watch the story unfold, or replaying Creature/Tribal/Civ with different playstyles (e.g., friendly vs. fierce)?
-4. **Platform & Engine Direction** *(once the design feels right)*:
-   - Desktop app (Godot, Unity, Unreal) vs. Web/cross-platform? (Godot is free, lightweight, great for stylized 3D/2.5D, and friendly for indie projects.)
+1. **Milestone 0 — Design & Engine Foundation (Current):** Finalize creature/evolution data model, procedural animation approach, visual look target, and game engine.
+2. **Milestone 1 — The Creature Creator Toybox:** Full stylized 3D Creature Creator + cozy interactive test playground (walk, run, jump, eat, dance, emote, photo mode, save/load creatures).
+3. **Milestone 2 — Creature Stage (Playable Slice):** One lush, multi-biome island with living wildlife, fossil/part hunting, upgrades & transmog, social & survival interactions, nests, and evolving to Tribal readiness. **Major playtest with wife!**
+4. **Milestone 3 — Expand the Arc:** Based on playtesting, either build **Tribal Stage** (forward) or **Cell Stage** (backward) next, reusing the exact same creature & trait pipeline.
+5. **Milestone 4 — Complete the Planetary Arc:** Finish remaining stages + full Civilization Creators + seamless era transitions.
